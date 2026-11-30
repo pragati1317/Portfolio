@@ -7,7 +7,7 @@ const Profile = () => {
 
   
   const [ProfileData, setProfile]=useState(' Pragati Gupta');
-  const [Summary , setSummary]=useState('Software Engineer with 2 years of experience in developing scalable Java/Spring Boot microservices, REST APIs, and distributed systems. Skilled in Kafka, Kubernetes, SQL, and real-time data processing workflows, with strong problem-solving abilities demonstrated through 500+ solved coding challenges.');
+  const [Summary , setSummary]=useState('Software Engineer with 2+ years of experience in enterprise software development using Java, Spring Boot, REST APIs, and microservices. Experienced in distributed data-processing systems, database integration, Kafka-based event processing, Apache Spark, and Kubernetes-based deployments. Skilled in production troubleshooting, root-cause analysis, backend performance optimization, and improving system reliability. Hands-on experience with AWS-hosted Kubernetes environments, along with frontend development experience using React.js and Node.js.');
 
   const ProfileValue=[
     {

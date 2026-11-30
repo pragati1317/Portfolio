@@ -118,13 +118,15 @@ const experienceData = [
     duration: "Aug 2024 - Present",
     location: "Bangalore, India",
     points: [
-      "Engineered high-throughput REST APIs and distributed data processing services using Java, Spring Boot, and Kafka-integrated workflows, ensuring data integrity and improving system scalability and reliability.",
-      "Designed an advanced diagnostics engine within the 'Holistic View' platform, systematically isolating schema mapping bugs and architecture bottlenecks across MinIO, YugabyteDB, and NFS tiers.",
-      "Optimized product processing execution by 17% by automating distributed background task trackers and cron architectures to schedule variable loops down to 5-minute intervals.",
-      "Orchestrated cloud-native microservices by developing custom configuration templates via Helm charts deployed directly onto cluster-wide Kubernetes nodes.",
-      "Formulated zero-downtime hotfixes and mitigation parameters within intricate staging platforms to prevent critical data replication lag anomalies.",
-      "Contributing to monitoring and data-processing workflows leveraging Kafka-based event streams to detect data ingestion failures and transaction irregularities in real-time processing pipelines."
-    ]
+"Developed and optimized backend services using Java, Spring Boot, REST APIs, and OpenFeign, applying Java 8+ features, OOP principles, Collections, and exception handling to build maintainable backend modules.",
+"Contributed to distributed data-processing pipelines using Apache Spark, improving application scalability, processing efficiency, and reliability.",
+"Designed a diagnostics engine within the Holistic View platform to identify schema-mapping issues and troubleshoot bottlenecks across MinIO, YugabyteDB, and NFS storage layers.",
+"Transitioned production storage from a single-instance to a replicated multi-instance MinIO model, eliminating a Single Point of Failure (SPOF) for background Apache Spark data-processing pipelines.",
+"Optimized Java-based background task scheduling and processing workflows, resolving thread-safety and race-condition edge cases to prevent premature task execution and reduce execution latency by 25%.",
+"Managed microservices deployments using custom Helm charts and Kubernetes, supporting reliable application releases across production environments.",
+"Supported application deployments in AWS-hosted Kubernetes environments by configuring Helm charts and deploying application services.",
+"Investigated production issues, analyzed application logs, implemented hotfixes, and improved error handling to mitigate data replication delays and maintain system reliability.",
+"Contributed to Kafka-based event-processing and monitoring workflows to identify data-ingestion failures,file-system anomalies, and transaction irregularities."    ]
   },
   {
     id: 2,
@@ -141,10 +143,9 @@ const experienceData = [
     duration: "Feb 2024 - June 2024",
     location: "Indore, India",
     points: [
-      "Developed full-stack web modules using React.js and Node.js, resulting in a direct 5% performance optimization in application layout responsiveness and state data updates.",
-      "Hardened database schemas and optimized endpoint routing targets, accelerating overall backend MySQL database execution and performance metrics by 20%.",
-      "Designed end-to-end integration and load-testing scripts using Selenium to validate data routing limits and track framework stability under simulated concurrency."
-    ]
+  "Developed full-stack web modules using React.js and Node.js, improving application layout responsiveness and state-update performance by 5%.",
+  "Optimized MySQL database schemas and backend API routing, improving database execution performance by 20%.",
+  "Designed end-to-end integration and load-testing scripts using Selenium to validate data-routing limits and evaluate application stability under simulated concurrent requests."   ]
   }
 ]
 

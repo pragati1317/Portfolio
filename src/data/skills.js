@@ -15,6 +15,7 @@ export const skillsCategories = [
       { skill: "Helm Charts", exp: "2+ years" },
       { skill: "Kafka", exp: "2+ years" },
       { skill: "Distributed Systems", exp: "2+ years" },
+        { skill: "Apache Spark", exp: "2+ years" }
     ]
   },
   {
@@ -22,6 +23,7 @@ export const skillsCategories = [
     skills: [
       { skill: "MySQL", exp: "2+ years" },
       { skill: "YugabyteDB", exp: "2+ years" },
+      { skill: "MongoDB", exp: "1 month" }
     ]
   },
   {
