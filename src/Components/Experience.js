@@ -118,16 +118,27 @@ const experienceData = [
     duration: "Aug 2024 - Present",
     location: "Bangalore, India",
     points: [
-"Developed and optimized backend services using Java, Spring Boot, REST APIs, and OpenFeign, applying Java 8+ features, OOP principles, Collections, and exception handling to build maintainable backend modules.",
-"Contributed to distributed data-processing pipelines using Apache Spark, improving application scalability, processing efficiency, and reliability.",
-"Designed a diagnostics engine within the Holistic View platform to identify schema-mapping issues and troubleshoot bottlenecks across MinIO, YugabyteDB, and NFS storage layers.",
-"Transitioned production storage from a single-instance to a replicated multi-instance MinIO model, eliminating a Single Point of Failure (SPOF) for background Apache Spark data-processing pipelines.",
-"Optimized Java-based background task scheduling and processing workflows, resolving thread-safety and race-condition edge cases to prevent premature task execution and reduce execution latency by 25%.",
-"Managed microservices deployments using custom Helm charts and Kubernetes, supporting reliable application releases across production environments.",
-"Supported application deployments in AWS-hosted Kubernetes environments by configuring Helm charts and deploying application services.",
-"Investigated production issues, analyzed application logs, implemented hotfixes, and improved error handling to mitigate data replication delays and maintain system reliability.",
-"Contributed to Kafka-based event-processing and monitoring workflows to identify data-ingestion failures,file-system anomalies, and transaction irregularities."    ]
-  },
+// "Developed and optimized backend services using Java, Spring Boot, REST APIs, and OpenFeign, applying Java 8+ features, OOP principles, Collections, and exception handling to build maintainable backend modules.",
+// "Contributed to distributed data-processing pipelines using Apache Spark, improving application scalability, processing efficiency, and reliability.",
+// "Designed a diagnostics engine within the Holistic View platform to identify schema-mapping issues and troubleshoot bottlenecks across MinIO, YugabyteDB, and NFS storage layers.",
+// "Transitioned production storage from a single-instance to a replicated multi-instance MinIO model, eliminating a Single Point of Failure (SPOF) for background Apache Spark data-processing pipelines.",
+// "Optimized Java-based background task scheduling and processing workflows, resolving thread-safety and race-condition edge cases to prevent premature task execution and reduce execution latency by 25%.",
+// "Managed microservices deployments using custom Helm charts and Kubernetes, supporting reliable application releases across production environments.",
+// "Supported application deployments in AWS-hosted Kubernetes environments by configuring Helm charts and deploying application services.",
+// "Investigated production issues, analyzed application logs, implemented hotfixes, and improved error handling to mitigate data replication delays and maintain system reliability.",
+// "Contributed to Kafka-based event-processing and monitoring workflows to identify data-ingestion failures,file-system anomalies, and transaction irregularities." 
+
+
+"Developed and maintained backend services using Java, Spring Boot, REST APIs, and OpenFeign,implementing reusable backend components and service integrations for enterprise applications.",
+"Developed a diagnostic engine as part of the Holistic View module to identify schema-mapping issues and troubleshoot bottlenecks in data creation layers and workflows involving MinIO and YugabyteDB.",
+"Contributed to distributed Apache Spark processing pipelines handling hundreds of GB of data, working on parallel execution, resource utilization, and memory optimization to improve processing reliability.",
+"Transitioned production storage from a single-instance to a replicated multi-instance MinIO architecture, eliminating a Single Point of Failure (SPOF) for background Spark data-processing pipelines.",
+"Resolved concurrency and race-condition issues in Java-based background task scheduling by improving executor coordination, timeout handling, and task interruption logic, reducing execution latency by 25%.",
+"Contributed to the migration of services from Java 8 to Java 21, resolving dependency and environment compatibility issues, updating Docker images, addressing vulnerabilities, and preparing Helm charts for Kubernetes deployments in AWS-hosted environments.",
+"Worked on Kafka-based event-processing and monitoring workflows to identify data-ingestion failures and file-system anomalies, improving production issue detection and troubleshooting.",
+"Investigated production issues through application logs and root-cause analysis, implemented hotfixes, and improved error handling to mitigate data-replication delays and maintain system reliability."
+  ]
+ },
   {
     id: 2,
     role: "Software Engineering Intern",
